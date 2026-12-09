@@ -1,0 +1,23 @@
+[project]
+name = "algo-trader-tools-dify-plugin"
+version = "0.1.0"
+description = "Dify tool plugin for Algo Trader Tools"
+requires-python = ">=3.12"
+dependencies = ["dify_plugin==0.11.1"]
+
+[dependency-groups]
+dev = ["pytest>=8", "respx>=0.22", "ruff>=0.8", "pyyaml>=6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+# Written by scripts/generate.py; the tests compare it with the generator's output.
+extend-exclude = ["att/operations.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

@@ -1,0 +1,47 @@
+identity:
+  author: algotradertools
+  name: algo_trader_tools
+  label:
+    en_US: Algo Trader Tools
+  description:
+    en_US: >-
+      Manage MetaTrader 4 and 5 trade copying: accounts, copiers, followers and their copy rules, dedicated IPs and the
+      copier engine's activity log.
+  icon: icon.svg
+  icon_dark: icon-dark.svg
+  tags:
+    - finance
+    - business
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: API key
+    placeholder:
+      en_US: att_…
+    help:
+      en_US: >-
+        Create a key in the Algo Trader Tools app under API keys. Its scopes decide what the tools may do: read-only
+        scopes for reporting, write scopes to change copiers and followers.
+    url: https://algotradertools.com/docs/authentication
+tools:
+  - tools/list_accounts.yaml
+  - tools/get_account.yaml
+  - tools/disconnect_account.yaml
+  - tools/use_dedicated_ip.yaml
+  - tools/list_dedicated_ips.yaml
+  - tools/list_copiers.yaml
+  - tools/create_copier.yaml
+  - tools/get_copier.yaml
+  - tools/update_copier.yaml
+  - tools/delete_copier.yaml
+  - tools/list_followers.yaml
+  - tools/add_follower.yaml
+  - tools/get_follower.yaml
+  - tools/update_follower.yaml
+  - tools/remove_follower.yaml
+  - tools/list_copy_events.yaml
+extra:
+  python:
+    source: provider/algo_trader_tools.py

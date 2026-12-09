@@ -1,0 +1,39 @@
+version: 0.1.0
+type: plugin
+author: algotradertools
+name: algo_trader_tools
+label:
+  en_US: Algo Trader Tools
+description:
+  en_US: >-
+    Manage MetaTrader 4 and 5 trade copying from Dify: list accounts and their figures, create copiers, attach
+    followers with their copy rules, pause and resume them, and read what the copier engine did.
+icon: icon.svg
+icon_dark: icon-dark.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/algo_trader_tools.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.7.0
+created_at: 2026-12-09T12:00:00Z
+privacy: PRIVACY.md
+repo: https://github.com/Algo-Trader-Tools/dify-plugin-algo-trader-tools
+contact: support@algotradertools.com
+network:
+  domains:
+    - api.algotradertools.com
+verified: false
+tags:
+  - finance
+  - business
